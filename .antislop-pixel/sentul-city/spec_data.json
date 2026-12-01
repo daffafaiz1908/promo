@@ -1,0 +1,301 @@
+{
+ "mode": "Link capture",
+ "source": "https://promo.sentulcity.co.id/",
+ "viewport": "1520x848 CSS px @ dsf 1.5 (full 1520x5879 CSS px)",
+ "fonts": [
+  "Montserrat (300 800 italic)",
+  "Montserrat (300 800 normal)",
+  "Open Sans (300 700 italic)",
+  "Open Sans (300 700 normal)"
+ ],
+ "font_stacks": [
+  [
+   "Arial, sans-serif",
+   389
+  ],
+  [
+   "\"Open Sans\"",
+   50
+  ],
+  [
+   "Montserrat",
+   46
+  ],
+  [
+   "Arial",
+   4
+  ],
+  [
+   "\"Times New Roman\"",
+   1
+  ],
+  [
+   "\"Open Sans\", Arial, sans-serif",
+   1
+  ]
+ ],
+ "bg_colors": [
+  [
+   "rgba(255, 255, 255, 0)",
+   113
+  ],
+  [
+   "#ffffff",
+   27
+  ],
+  [
+   "#a62829",
+   14
+  ],
+  [
+   "rgba(255, 255, 255, 0.5)",
+   4
+  ],
+  [
+   "#232d5c",
+   2
+  ],
+  [
+   "rgba(35, 45, 92, 0.9)",
+   2
+  ],
+  [
+   "rgba(18, 121, 253, 0)",
+   1
+  ]
+ ],
+ "fg_colors": [
+  [
+   "#232d5c",
+   29
+  ],
+  [
+   "#ffffff",
+   14
+  ],
+  [
+   "#3f4144",
+   5
+  ],
+  [
+   "#dcd9d9",
+   3
+  ],
+  [
+   "#cecece",
+   1
+  ],
+  [
+   "#cbcbcb",
+   1
+  ],
+  [
+   "#a62829",
+   1
+  ]
+ ],
+ "border_colors": [
+  [
+   "#1279fd",
+   4
+  ],
+  [
+   "#d8d8d8",
+   1
+  ]
+ ],
+ "type_scale": [
+  [
+   [
+    "span",
+    "14px",
+    "300",
+    "0px",
+    "normal"
+   ],
+   9
+  ],
+  [
+   [
+    "span",
+    "20px",
+    "500",
+    "0px",
+    "normal"
+   ],
+   6
+  ],
+  [
+   [
+    "span",
+    "18px",
+    "500",
+    "0px",
+    "normal"
+   ],
+   6
+  ],
+  [
+   [
+    "label",
+    "14px",
+    "400",
+    "17px",
+    "normal"
+   ],
+   4
+  ],
+  [
+   [
+    "span",
+    "22px",
+    "700",
+    "0px",
+    "normal"
+   ],
+   4
+  ],
+  [
+   [
+    "span",
+    "20px",
+    "600",
+    "normal",
+    "normal"
+   ],
+   4
+  ],
+  [
+   [
+    "span",
+    "32px",
+    "700",
+    "0px",
+    "normal"
+   ],
+   3
+  ],
+  [
+   [
+    "span",
+    "24px",
+    "500",
+    "0px",
+    "normal"
+   ],
+   3
+  ],
+  [
+   [
+    "span",
+    "12px",
+    "400",
+    "0px",
+    "normal"
+   ],
+   2
+  ],
+  [
+   [
+    "span",
+    "36px",
+    "700",
+    "normal",
+    "normal"
+   ],
+   2
+  ],
+  [
+   [
+    "span",
+    "14px",
+    "400",
+    "normal",
+    "normal"
+   ],
+   2
+  ],
+  [
+   [
+    "span",
+    "16px",
+    "400",
+    "normal",
+    "normal"
+   ],
+   1
+  ],
+  [
+   [
+    "span",
+    "26px",
+    "500",
+    "0px",
+    "normal"
+   ],
+   1
+  ],
+  [
+   [
+    "button",
+    "16px",
+    "600",
+    "19px",
+    "normal"
+   ],
+   1
+  ]
+ ],
+ "radii": [
+  [
+   "50%",
+   25
+  ],
+  [
+   "25px",
+   24
+  ],
+  [
+   "30px",
+   12
+  ],
+  [
+   "15px",
+   10
+  ],
+  [
+   "20px",
+   4
+  ],
+  [
+   "100px",
+   2
+  ],
+  [
+   "32px",
+   2
+  ]
+ ],
+ "shadows": [
+  [
+   "rgba(0, 0, 0, 0) 0px 5px 5px 0px",
+   6
+  ],
+  [
+   "rgb(221, 221, 221) 0px 2px 3px 0px inset",
+   4
+  ],
+  [
+   "rgba(0, 140, 255, 0.8) 0px 5px 25px -5px",
+   1
+  ]
+ ],
+ "gaps": [
+  [
+   "7px",
+   5
+  ]
+ ],
+ "states": [],
+ "motion": []
+}

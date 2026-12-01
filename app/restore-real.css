@@ -1,0 +1,92 @@
+/* Real-asset restoration requested by the owner; overrides antislop-pixel placeholders. */
+[data-px="46"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: url("/images/ref/b4ce4bc0-heroimage-original-1.webp") !important;
+  background-position: 50% 50% !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+
+[data-px="52"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: url("/images/ref/a2742ab9-bg-putih.jpg") !important;
+  background-position: 50% 50% !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+
+[data-px="55"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: url("/images/ref/b5d2fb9c-bev-clubhouse-b_10000000un0tc0d4000000.png") !important;
+  background-position: 50% 50% !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+
+[data-px="58"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: url("/images/ref/a2742ab9-bg-putih.jpg") !important;
+  background-position: 50% 50% !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+
+[data-px="61"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: url("/images/ref/6a6ffdec-cta-desktop-1.png") !important;
+  background-position: 50% 50% !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+
+.px-media {
+  background-color: transparent !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  background-size: 100% 100% !important;
+}
+
+.px-media[data-px="496"] { background-image: url("/images/ref/7550e2a9-png-centronia-residence-color_1055017000000000000000.png") !important; }
+.px-media[data-px="814"] { background-image: url("/images/ref/3652849b-logo-uptown-park-color-1_106a014000000000000000.png") !important; background-size: contain !important; }
+.px-media[data-px="840"] { background-image: url("/images/ref/bb78f4bf-sc-logo-putih.svg") !important; background-size: contain !important; }
+.px-media[data-px="860"] { background-image: url("/images/ref/1f6cc069-bebas-biaya-kpr-copy-2_10py022000000000000000.png") !important; background-size: contain !important; }
+.px-media[data-px="865"] { background-image: url("/images/ref/6d8079ad-sc-logo.svg") !important; background-size: contain !important; }
+.px-media[data-px="1369"] { background-image: url("/images/ref/83a48f8b-png-saffron-apartment-white_105501y000000000000000.png") !important; background-size: contain !important; }
+
+.lp-slider .px-media {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background-size: cover !important;
+  opacity: 0 !important;
+}
+
+.lp-slider .px-media[data-px="501"],
+.lp-slider .px-media[data-px="524"],
+.lp-slider .px-media[data-px="823"],
+.lp-slider .px-media[data-px="1007"],
+.lp-slider .px-media[data-px="1374"] {
+  opacity: 1 !important;
+}
+
+.lp-slider .px-media[data-px="499"] { background-image: url("/images/ref/centronia-1.webp") !important; }
+.lp-slider .px-media[data-px="500"] { background-image: url("/images/ref/centronia-2.webp") !important; }
+.lp-slider .px-media[data-px="501"] { background-image: url("/images/ref/centronia-3.webp") !important; }
+.lp-slider .px-media[data-px="522"] { background-image: url("/images/ref/fasilitas-1.webp") !important; }
+.lp-slider .px-media[data-px="523"] { background-image: url("/images/ref/fasilitas-2.webp") !important; }
+.lp-slider .px-media[data-px="524"] { background-image: url("/images/ref/fasilitas-3.webp") !important; }
+.lp-slider .px-media[data-px="821"] { background-image: url("/images/ref/uptown-1.webp") !important; }
+.lp-slider .px-media[data-px="822"] { background-image: url("/images/ref/uptown-2.webp") !important; }
+.lp-slider .px-media[data-px="823"] { background-image: url("/images/ref/uptown-3.webp") !important; }
+.lp-slider .px-media[data-px="1005"] { background-image: url("/images/ref/spring-1.webp") !important; }
+.lp-slider .px-media[data-px="1006"] { background-image: url("/images/ref/spring-2.webp") !important; }
+.lp-slider .px-media[data-px="1007"] { background-image: url("/images/ref/spring-3.webp") !important; }
+.lp-slider .px-media[data-px="1372"] { background-image: url("/images/ref/saffron-1.webp") !important; }
+.lp-slider .px-media[data-px="1373"] { background-image: url("/images/ref/saffron-2.webp") !important; }
+.lp-slider .px-media[data-px="1374"] { background-image: url("/images/ref/saffron-3.webp") !important; }
